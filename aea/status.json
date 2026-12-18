@@ -6,15 +6,15 @@
   },
   "source": {
     "branch": "feat/aea-agent-bridge",
-    "commit": "1719288b3646273a89207b7665f97a71e3d1dd3d",
-    "committedAt": "2026-12-18T04:43:32+08:00",
-    "checkedAt": "2026-12-17T20:44:35+00:00",
+    "commit": "dd3015d3e918d4d890e171fda916f55e55442af6",
+    "committedAt": "2026-12-18T10:37:47+08:00",
+    "checkedAt": "2026-12-18T02:38:48+00:00",
     "trackerRevision": "AEA-REQ-20261026-01",
     "remoteVerified": true
   },
   "publication": {
     "mode": "github-actions",
-    "generatedAt": "2026-12-17T20:44:35+00:00",
+    "generatedAt": "2026-12-18T02:38:48+00:00",
     "content": "full-requirements"
   },
   "taxonomy": {
